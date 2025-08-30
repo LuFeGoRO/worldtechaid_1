@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presentación WorldTechAid</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      color: #333;
+    }
+    .slide {
+      width: 100%;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px;
+    }
+    .slide h1, .slide h2 {
+      margin-bottom: 20px;
+    }
+    .slide p {
+      max-width: 700px;
+      line-height: 1.6;
+    }
+    .slide:nth-child(odd) {
+      background: #ffffff;
+    }
+    .slide:nth-child(even) {
+      background: #e3f2fd;
+    }
+    nav {
+      position: fixed;
+      bottom: 20px;
+      width: 100%;
+      text-align: center;
+    }
+    nav button {
+      background: #1976d2;
+      color: #fff;
+      border: none;
+      padding: 12px 20px;
+      margin: 0 5px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    nav button:hover {
+      background: #0d47a1;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Diapositiva 1 -->
+  <section class="slide">
+    <h1>🌍WorldTechAid</h1>
+    <h2>Empresa de Ayuda Mundial</h2>
+    <p>Soluciones técnicas en computación, electrónica, software, electrodomésticos, mecánica, rescates y resolución de conflictos globales.</p>
+  </section>
+
+  <!-- Diapositiva 2 -->
+  <section class="slide">
+    <h2>Misión y Visión</h2>
+    <p><strong>Misión:</strong> Proveer soluciones técnicas y tecnológicas en cualquier parte del mundo, apoyando comunidades, empresas y gobiernos en situaciones de necesidad.</p>
+    <p><strong>Visión:</strong> Convertirnos en la red global más confiable de ayuda técnica y resolución de problemas para el 2035.</p>
+  </section>
+
+  <!-- Diapositiva 3 -->
+  <section class="slide">
+    <h2>La empresa como sistema</h2>
+    <p><strong>Entradas:</strong> Solicitudes, alertas de emergencia, técnicos y recursos.</p>
+    <p><strong>Procesos:</strong> Diagnóstico → asignación de expertos → solución → monitoreo.</p>
+    <p><strong>Salidas:</strong> Problemas resueltos, rescates, reducción de conflictos.</p>
+    <p><strong>Retroalimentación:</strong> Encuestas y reportes.</p>
+  </section>
+
+  <!-- Diapositiva 4 -->
+  <section class="slide">
+    <h2>Datos e Información</h2>
+    <p><strong>Datos:</strong> Número de emergencias, técnicos disponibles, tipo de fallas.</p>
+    <p><strong>Información:</strong> Mapas globales, reportes de impacto, estadísticas de problemas más frecuentes.</p>
+  </section>
+
+  <!-- Diapositiva 5 -->
+  <section class="slide">
+    <h2>Ciclo de vida del software (SDLC)</h2>
+    <p>Análisis → Diseño → Desarrollo → Pruebas → Implementación → Mantenimiento</p>
+  </section>
+
+  <!-- Diapositiva 6 -->
+  <section class="slide">
+    <h2>Metodología Ágil (Scrum)</h2>
+    <p>Sprints de 2 semanas con entregas incrementales de cada módulo: soporte computacional, electrónico, rescates y conflictos globales.</p>
+  </section>
+
+  <!-- Diapositiva 7 -->
+  <section class="slide">
+    <h2>Procesos de negocio</h2>
+    <p>Usuario reporta problema → Sistema clasifica → Asigna experto → Se resuelve → Reporte final.</p>
+    <p>En emergencias globales: Alerta → Protocolo → Respuesta → Coordinación con gobiernos/ONGs → Informe.</p>
+  </section>
+
+  <!-- Diapositiva 8 -->
+  <section class="slide">
+    <h2>Conclusión</h2>
+    <p>WorldTechAid demuestra cómo la tecnología y la cooperación global pueden resolver problemas técnicos y humanitarios, generando un impacto positivo en todo el mundo.</p>
+  </section>
+
+  <!-- Navegación -->
+  <nav>
+    <button onclick="prevSlide()">⬅ Anterior</button>
+    <button onclick="nextSlide()">Siguiente ➡</button>
+  </nav>
+
+  <script>
+    const slides = document.querySelectorAll('.slide');
+    let currentSlide = 0;
+
+    function showSlide(index) {
+      slides.forEach((s, i) => {
+        s.style.display = (i === index) ? 'flex' : 'none';
+      });
+    }
+
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      showSlide(currentSlide);
+    }
+
+    function prevSlide() {
+      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+      showSlide(currentSlide);
+    }
+
+    // Mostrar la primera al inicio
+    showSlide(currentSlide);
+  </script>
+
+</body>
+</html>
